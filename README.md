@@ -1,5 +1,5 @@
 ## Bem vindo, me chamo Leo! 👋
-📒 Sou estudante de Engenharia de Software na faculdade Uniceplac! <br>
+📒 Sou estudante de Engenharia de Software na Universidade Católica de Brasília <br>
 
 👩‍💼 Áreas de interesse: gestão de projetos, front end e UI/UX Designer <br>
 
