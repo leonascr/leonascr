@@ -1,5 +1,3 @@
-# Hi, I'm Leonardo Costa 👋
-
 **Software Engineering Student | Web Development, Automation & Business Solutions**
 
 I develop web applications, internal systems, CRM solutions, and process automations focused on improving business operations.
