@@ -206,21 +206,3 @@ I currently work on solutions involving:
 * Working with APIs, integrations, and process automation;
 * Improving my knowledge of software architecture and infrastructure;
 * Exploring practical applications of artificial intelligence in business environments.
-
----
-
-## My Approach
-
-I believe software should do more than work technically.
-
-A good solution should be easy to use, simple to maintain, aligned with business needs, and capable of generating real operational value.
-
-My goal is to keep developing reliable, scalable, and well-structured solutions that help companies improve their processes.
-
----
-
-## Let's Connect
-
-I am always interested in exchanging ideas about software development, automation, CRM systems, artificial intelligence, integrations, and business technology.
-
-[LinkedIn](https://www.linkedin.com/in/leonardo-costa-97184620b/)
