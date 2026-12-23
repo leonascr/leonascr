@@ -20,6 +20,6 @@ Software Engineering student at Universidade Católica de Brasília (UCB), worki
 | **Automation and AI** | n8n, REST APIs, Claude, OpenAI |
 | **Infrastructure** | Docker, Linux VPS, EasyPanel, Vercel |
 
-Most of my work lives in private repositories because it runs inside companies.
+Have a manual process that should be a system? Let's talk.
 
 📍 Brasília, Brazil · [LinkedIn](https://www.linkedin.com/in/leonardo-costa-97184620b/)
