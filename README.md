@@ -19,4 +19,6 @@ I work in technology at Axxis Contabilidade, in Brasília, turning manual accoun
 | **Automation and AI** | n8n, REST APIs, Claude, OpenAI |
 | **Infrastructure** | Docker, Linux VPS, EasyPanel |
 
+Have a manual process that should be a system? Let's talk.
+
 📍 Brasília, Brazil · [LinkedIn](https://www.linkedin.com/in/leonardo-costa-97184620b/)
