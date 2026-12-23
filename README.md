@@ -1,25 +1,22 @@
 # Leonardo Costa
 
-**I build internal systems, CRMs and automations that replace manual work in real businesses.**
+**I build the internal systems, automations and AI tools behind an accounting firm.**
 
-Software Engineering student at Universidade Católica de Brasília (UCB), working at the intersection of software and accounting operations. I take projects from the first conversation with the people who will use them to deployment.
+I work in technology at Axxis Contabilidade, in Brasília, turning manual accounting and customer service routines into software the team uses every day. I also study Software Engineering at Universidade Católica de Brasília (UCB).
 
-### What I build
+### What I work on
 
-- **Business systems:** CRMs, internal platforms and customer service over WhatsApp
-- **Automation and integrations:** APIs, webhooks and scheduled routines that connect the tools a company already uses
-- **Applied AI:** Claude and OpenAI models inside everyday workflows
-- **Websites:** fast, responsive sites for local businesses
+- **Internal systems:** CRM, team platforms and customer service over WhatsApp
+- **Automation and integrations:** APIs, webhooks and scheduled routines that connect the tools the firm already uses
+- **Applied AI:** Claude and OpenAI models inside everyday accounting workflows
 
 ### Stack
 
 | | |
 |---|---|
 | **Front-end** | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
-| **Back-end and data** | Node.js, PostgreSQL, Supabase, Java |
+| **Back-end and data** | Node.js, PostgreSQL, Supabase |
 | **Automation and AI** | n8n, REST APIs, Claude, OpenAI |
-| **Infrastructure** | Docker, Linux VPS, EasyPanel, Vercel |
-
-Have a manual process that should be a system? Let's talk.
+| **Infrastructure** | Docker, Linux VPS, EasyPanel |
 
 📍 Brasília, Brazil · [LinkedIn](https://www.linkedin.com/in/leonardo-costa-97184620b/)
